@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MindMirror – Anonymous Mental Well-Being Survey</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #f8f9fa, #e6f0f2);
+    color: #333;
+}
+
+header {
+    background: #bde0fe;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #023047;
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+button {
+    padding: 14px;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: #8ecae6;
+    color: #023047;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #74b9d8;
+}
+
+.result {
+    background: #edf2fb;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.notice {
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MindMirror</h1>
+    <p>A private check-in with your mental well-being</p>
+</header>
+
+<section>
+
+<div class="card">
+    <h2>Your privacy matters</h2>
+    <p class="notice">
+        This survey is completely anonymous.
+        No names. No login. No data is saved or shared.
+    </p>
+</div>
+
+<div class="card">
+    <h2>Answer honestly — there are no right or wrong answers</h2>
+
+    <form id="survey">
+
+        <!-- QUESTIONS -->
+        <div class="question">
+            <p>1. I feel overwhelmed by my thoughts.</p>
+            <label><input type="radio" name="q1" value="3"> Almost always</label>
+            <label><input type="radio" name="q1" value="2"> Often</label>
+            <label><input type="radio" name="q1" value="1"> Sometimes</label>
+            <label><input type="radio" name="q1" value="0"> Rarely</label>
+        </div>
+
+        <div class="question">
+            <p>2. I feel emotionally exhausted.</p>
+            <label><input type="radio" name="q2" value="3"> Almost always</label>
+            <label><input type="radio" name="q2" value="2"> Often</label>
+            <label><input type="radio" name="q2" value="1"> Sometimes</label>
+            <label><input type="radio" name="q2" value="0"> Rarely</label>
+        </div>
+
+        <div class="question">
+            <p>3. I struggle to relax.</p>
+            <label><input type="radio" name="q3" value="3"> Almost always</label>
+            <label><input type="radio" name="q3" value="2"> Often</label>
+            <label><input type="radio" name="q3" value="1"> Sometimes</label>
+            <label><input type="radio" name="q3" value="0"> Rarely</label>
+        </div>
+
+        <div class="question">
+            <p>4. I feel lonely even around others.</p>
+            <label><input type="radio" name="q4" value="3"> Almost always</label>
+            <label><input type="radio" name="q4" value="2"> Often</label>
+            <label><input type="radio" name="q4" value="1"> Sometimes</label>
+            <label><input type="radio" name="q4" value="0"> Rarely</label>
+        </div>
+
+        <div class="question">
+            <p>5. I enjoy things I used to like.</p>
+                <label><input type="radio" name="q5" value="0"> Almost always</label>
+                        <label><input type="radio" name="q5" value="1"> Often</label>
+                        <label><input type="radio" name="q5" value="2"> Sometimes</label>
+                        <label><input type="radio" name="q5" value="3"> Rarely</label>
+                </div>
+
+                <div class="question">
+                        <p>6. I feel hopeful about the future.</p>
+                        <label><input type="radio" name="q6" value="0"> Almost always</label>
+                        <label><input type="radio" name="q6" value="1"> Often</label>
+                        <label><input type="radio" name="q6" value="2"> Sometimes</label>
+                        <label><input type="radio" name="q6" value="3"> Rarely</label>
+                </div>
+
+                <div class="question">
+                        <p>7. I sleep well.</p>
+                        <label><input type="radio" name="q7" value="0"> Almost always</label>
+                        <label><input type="radio" name="q7" value="1"> Often</label>
+                        <label><input type="radio" name="q7" value="2"> Sometimes</label>
+                        <label><input type="radio" name="q7" value="3"> Rarely</label>
+                </div>
+
+                <div class="question">
+                        <p>8. I feel anxious without knowing why.</p>
+                        <label><input type="radio" name="q8" value="3"> Almost always</label>
+                        <label><input type="radio" name="q8" value="2"> Often</label>
+                        <label><input type="radio" name="q8" value="1"> Sometimes</label>
+                        <label><input type="radio" name="q8" value="0"> Rarely</label>
+                </div>
+
+                <div class="question">
+                        <p>9. I feel emotionally supported.</p>
+                        <label><input type="radio" name="q9" value="0"> Almost always</label>
+                        <label><input type="radio" name="q9" value="1"> Often</label>
+                        <label><input type="radio" name="q9" value="2"> Sometimes</label>
+                        <label><input type="radio" name="q9" value="3"> Rarely</label>
+                </div>
+
+                <div class="question">
+                        <p>10. I feel comfortable expressing my emotions.</p>
+                        <label><input type="radio" name="q10" value="0"> Almost always</label>
+                        <label><input type="radio" name="q10" value="1"> Often</label>
+                        <label><input type="radio" name="q10" value="2"> Sometimes</label>
+                        <label><input type="radio" name="q10" value="3"> Rarely</label>
+                </div>
+
+                <button type="button" onclick="calculateResult()">See My Result</button>
+        </form>
+
+        <div id="result" class="result"></div>
+</div>
+
+</section>
+
+<script>
+function calculateResult() {
+        let total = 0;
+        const form = document.getElementById("survey");
+
+        for (let i = 1; i <= 10; i++) {
+                const q = form["q" + i];
+                let answered = false;
+                for (let option of q) {
+                        if (option.checked) {
+                                total += parseInt(option.value);
+                                answered = true;
+                        }
+                }
+                if (!answered) {
+                        alert("Please answer all questions.");
+                        return;
+                }
+        }
+
+        let title = "";
+        let message = "";
+        let tips = "";
+
+        if (total <= 10) {
+                title = "Generally Balanced Well-Being";
+                message = "You seem emotionally stable overall, though everyone has ups and downs.";
+                tips = `
+                        • Maintain routines that work for you
+                        • Continue expressing emotions
+                        • Protect your rest and boundaries
+                `;
+        } else if (total <= 20) {
+                title = "Emotionally Stressed";
+                message = "You may be carrying more emotional weight than you realize.";
+                tips = `
+                        • Take short mental breaks
+                        • Reduce pressure on yourself
+                        • Talk or write things out regularly
+                `;
+        } else {
+                title = "Emotionally Overwhelmed";
+                message = "You might be feeling mentally drained or unsupported right now.";
+                tips = `
+                        • Focus on basic self-care first
+                        • Reach out to someone you trust
+                        • Consider professional support if possible
+                `;
+        }
+
+        document.getElementById("result").innerHTML = `
+                <h3>${title}</h3>
+                <p>${message}</p>
+                <p><strong>What might help:</strong><br>${tips}</p>
+                <p class="notice">
+                        This is not a diagnosis. If you feel unsafe or overwhelmed, please reach out to a trusted person or professional.
+                </p>
+        `;
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE HTML>
+
+<html>
+
+<head>
+  <title>Untitled</title>
+</head>
+
+<body>
+
+</body>
+
+</html>
